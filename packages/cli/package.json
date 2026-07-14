@@ -1,0 +1,8 @@
+{
+  "name": "@attack-path/cli",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "attack-path": "./src/index.ts"
+  }
+}
