@@ -1,0 +1,3 @@
+# Encrypt assessment artifacts by default
+
+AWS authorization snapshots, analysis results, and interactive reports will be encrypted at rest by default using the age v1 format around canonical JSON artifacts, including canonical JSON Lines streams where appropriate; plaintext export will require an explicit choice. Native age recipients, multiple recipients, and passphrase mode will be supported initially through an interoperable Node.js implementation, while SSH recipients and hardware plugins are deferred. Plaintext-by-default was rejected because these artifacts concentrate identity relationships and actionable escalation routes, while custom cryptography was rejected in favor of an established interoperable format.
