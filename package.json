@@ -1,0 +1,19 @@
+{
+  "name": "iam-attack-path-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "analyze": "node packages/cli/src/index.ts analyze",
+    "test": "node --test --test-reporter=spec packages/**/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.2"
+  }
+}
